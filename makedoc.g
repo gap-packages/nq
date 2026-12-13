@@ -10,7 +10,6 @@ AutoDoc(rec(
         appendix := [ "cli.xml" ],
         bib := "nqbib.xml",
         entities := rec(
-            see := "<Alt Only=\"LaTeX\">$\to$</Alt><Alt Not=\"LaTeX\">--&gt;</Alt>",
             nq := "<Package>nq</Package>",
         ),
     ),
