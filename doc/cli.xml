@@ -90,7 +90,7 @@ has not been proven.
 <Mark>-a</Mark>
 <Item>For each factor of the lower central series a file is
 created in the current directory that contains an integer
-matrix describing the factor as abelian group. The first
+matrix describing the factor as an abelian group. The first
 number in that file is the number of columns of the matrix.
 Then the matrix follows in row major order. The matrix for
 the i-th factor is put into the file
