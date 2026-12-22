@@ -11,6 +11,7 @@
   <year>1959</year>
   <volume>10</volume>
   <pages>165&ndash;178</pages>
+  <doi>10.1093/qmath/10.1.165</doi>
 </article></entry>
 
 <entry id="LS90"><article>
@@ -24,6 +25,7 @@
   <volume>9</volume>
   <number>5&ndash;6</number>
   <pages>665&ndash;675</pages>
+  <doi>10.1016/S0747-7171(08)80081-8</doi>
 </article></entry>
 
 <entry id="NewmanNickel94"><article>
@@ -36,6 +38,7 @@
   <year>1994</year>
   <volume>96</volume>
   <pages>39&ndash;45</pages>
+  <doi>10.1016/0022-4049(94)90085-X</doi>
 </article></entry>
 
 <entry id="Nickel96"><inproceedings>
@@ -50,6 +53,7 @@
   <series>DIMACS Series in Discrete Mathematics and Theoretical Computer
       Science</series>
   <pages>175&ndash;191</pages>
+  <doi>10.1090/dimacs/025/09</doi>
 </inproceedings></entry>
 
 <entry id="Sims94"><book>
@@ -70,6 +74,7 @@
   <year>1990</year>
   <volume>9</volume>
   <pages>725&ndash;733</pages>
+  <doi>10.1016/S0747-7171(08)80085-5</doi>
   <other type="publisher">Academic Press</other>
 </article></entry>
 
